@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-09T20:52:06 CET" name="Default suite" finished-at="2026-12-09T20:52:31 CET" duration-ms="24887">
+    <groups>
+    </groups>
+    <test started-at="2026-12-09T20:52:06 CET" name="Default test" finished-at="2026-12-09T20:52:31 CET" duration-ms="24887">
+      <class name="testpkg.AbhiBusTest">
+        <test-method is-config="true" signature="reportSetup()[pri:0, instance:testpkg.AbhiBusTest@5876a9af]" started-at="2026-12-09T20:52:06 CET" name="reportSetup" finished-at="2026-12-09T20:52:06 CET" duration-ms="176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportSetup -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testpkg.AbhiBusTest@5876a9af]" started-at="2026-12-09T20:52:07 CET" name="setUp" finished-at="2026-12-09T20:52:13 CET" duration-ms="6118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="busSearchTest(java.lang.String,java.lang.String)[pri:0, instance:testpkg.AbhiBusTest@5876a9af]" started-at="2026-12-09T20:52:13 CET" name="busSearchTest" data-provider="busData" finished-at="2026-12-09T20:52:21 CET" duration-ms="7691" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[bangalore]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chennai]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- busSearchTest -->
+        <test-method is-config="true" signature="logResult(org.testng.ITestResult)[pri:0, instance:testpkg.AbhiBusTest@5876a9af]" started-at="2026-12-09T20:52:21 CET" name="logResult" finished-at="2026-12-09T20:52:21 CET" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=busSearchTest status=SUCCESS method=AbhiBusTest.busSearchTest(java.lang.String,java.lang.String)[pri:0, instance:testpkg.AbhiBusTest@5876a9af] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logResult -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testpkg.AbhiBusTest@5876a9af]" started-at="2026-12-09T20:52:21 CET" name="tearDown" finished-at="2026-12-09T20:52:21 CET" duration-ms="286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testpkg.AbhiBusTest@5876a9af]" started-at="2026-12-09T20:52:21 CET" name="setUp" finished-at="2026-12-09T20:52:23 CET" duration-ms="1797" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="busSearchTest(java.lang.String,java.lang.String)[pri:0, instance:testpkg.AbhiBusTest@5876a9af]" started-at="2026-12-09T20:52:23 CET" name="busSearchTest" data-provider="busData" finished-at="2026-12-09T20:52:31 CET" duration-ms="7789" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[kochi]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[coimbatore]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- busSearchTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testpkg.AbhiBusTest@5876a9af]" started-at="2026-12-09T20:52:31 CET" name="tearDown" finished-at="2026-12-09T20:52:31 CET" duration-ms="262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="logResult(org.testng.ITestResult)[pri:0, instance:testpkg.AbhiBusTest@5876a9af]" started-at="2026-12-09T20:52:31 CET" name="logResult" finished-at="2026-12-09T20:52:31 CET" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=busSearchTest status=SUCCESS method=AbhiBusTest.busSearchTest(java.lang.String,java.lang.String)[pri:0, instance:testpkg.AbhiBusTest@5876a9af] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logResult -->
+        <test-method is-config="true" signature="reportFlush()[pri:0, instance:testpkg.AbhiBusTest@5876a9af]" started-at="2026-12-09T20:52:31 CET" name="reportFlush" finished-at="2026-12-09T20:52:31 CET" duration-ms="259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportFlush -->
+      </class> <!-- testpkg.AbhiBusTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
